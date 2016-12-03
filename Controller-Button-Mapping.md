@@ -1,12 +1,12 @@
 **Logitech Controller:**
 
-Button 1 = 1  
+Button 1 = 1 (Left button of right side button set)  
 
-Button 2 = 2  
+Button 2 = 2 (Lower button of right side button set)  
 
-Button 3 = 3  
+Button 3 = 3 (Right button of right side button set)  
 
-Button 4 = 4  
+Button 4 = 4 (Upper button of right side button set)  
 
 Button 5 = 5 (Left Bumper)  
 
@@ -34,34 +34,34 @@ Axis 3 = Right Stick, Y-Axis
 
 **Razer Sabertooth:**
 
-Button 1 = a or m6  
+Button 1 = a (Lower of XYAB button set) or m6  
 
-Button 2 = b  
+Button 2 = b (Right on XYAB button set)  
 
-Button 3 = x or m5  
+Button 3 = x (Left on XYAB button set) or m5  
 
-Button 4 = y  
+Button 4 = y (Upper on XYAB button set)  
 
-Button 5 = lb  
+Button 5 = Left Bumper  
 
-Button 6 = rb  
+Button 6 = Right Bumper  
 
-Button 7 = back or m1  
+Button 7 = back (Left on center console) or m1  
 
-Button 8 = start  
+Button 8 = start (Right on center console)  
 
-Button 9 = left analog stick or m3  
+Button 9 = Left analog stick or m3  
 
-Button 10 = right analog stick  
+Button 10 = Right analog stick  
 
-Axis 0 = LX axis  
+Axis 0 = Left X-axis  
 
-Axis 1 = LY axis  
+Axis 1 = Left Y-axis  
 
-Axis 2 = L Trigger  
+Axis 2 = Left Trigger  
 
-Axis 3 = R trigger  
+Axis 3 = Right trigger  
 
-Axis 4 = RX axis  
+Axis 4 = Right X-axis  
 
-Axis 5 = RY axis  
+Axis 5 = Right Y-axis  
