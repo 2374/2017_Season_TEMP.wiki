@@ -1,4 +1,4 @@
-Logitech Controller:
+**Logitech Controller:**
 
 Button 1 = 1  
 
@@ -30,4 +30,38 @@ Axis 1 = Left Stick, Y-Axis
 
 Axis 2 = Right Stick, X-Axis  
 
-Axis 3 = Right Stick, Y-Axis
+Axis 3 = Right Stick, Y-Axis  
+
+**Razer Sabertooth:  **
+
+Button 1 = a or m6  
+
+Button 2 = b  
+
+Button 3 = x or m5  
+
+Button 4 = y  
+
+Button 5 = lb  
+
+Button 6 = rb  
+
+Button 7 = back or m1  
+
+Button 8 = start  
+
+Button 9 = left analog stick or m3  
+
+Button 10 = right analog stick  
+
+Axis 0 = LX axis  
+
+Axis 1 = LY axis  
+
+Axis 2 = L Trigger  
+
+Axis 3 = R trigger  
+
+Axis 4 = RX axis  
+
+Axis 5 = RY axis  
