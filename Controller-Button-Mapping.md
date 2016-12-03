@@ -32,7 +32,7 @@ Axis 2 = Right Stick, X-Axis
 
 Axis 3 = Right Stick, Y-Axis  
 
-**Razer Sabertooth:**
+**Razer Sabertooth Elite:**
 
 Button 1 = A (Lower of XYAB button set) or M6  
 
